@@ -7,7 +7,7 @@ const T = NE ? {
 } : {
   hello: 'Namaste Dharamraj Cartel, I would like a price.', name: 'Name: ', biz: 'Business: ', line: 'Product line: ', qty: 'Quantity: ', details: 'Details: ', src: 'Heard about us via: ',
   ask: 'Ask price', askLabel: n => 'Ask the price of ' + n, askMsg: 'Namaste Dharamraj Cartel, please share price, stock and delivery for: ',
-  count: n => n + ' products', none: 'No products match. Try another word or group.'
+  count: n => n + (n === 1 ? ' product' : ' products'), none: 'No products match. Try another word or group.'
 };
 const whatsapp = text => 'https://wa.me/' + PHONE + '?text=' + encodeURIComponent(text);
 
@@ -35,10 +35,10 @@ if (form) {
 const list = document.getElementById('goods');
 if (list) {
   const LINES = {
-    vehicle: ['Motorcycle Parts', 'Motor Vehicle Parts'],
+    vehicle: ['Motorcycle Parts', 'Motor Vehicle Parts', 'Tyres'],
     electrical: ['Electrical', 'Electronics'],
-    machinery: ['Machinery Parts'],
-    hardware: ['Hardware', 'Wires', 'G.I. Wire', 'Welding Rod', 'Slotted Angle'],
+    machinery: ['Machinery Parts', 'Generators'],
+    hardware: ['Hardware', 'Wires', 'G.I. Wire', 'Welding Rod', 'Slotted Angle', 'Tool Sets', 'Hand Tools', 'Power Tools', 'Safety Gear', 'Safes & Security', 'Garden Tools'],
     construction: ['Cement', 'Fiber', 'G.I. Sheet', 'GI Pipes', 'M.S. Pipe', 'M.S. Section', 'Sheets', 'Shutter Section']
   };
   const search = document.getElementById('search');
