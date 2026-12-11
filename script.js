@@ -35,11 +35,12 @@ if (form) {
 const list = document.getElementById('goods');
 if (list) {
   const LINES = {
+    steel: ['Stainless Steel'],
     vehicle: ['Motorcycle Parts', 'Motor Vehicle Parts', 'Tyres'],
     electrical: ['Electrical', 'Electronics'],
     machinery: ['Machinery Parts', 'Generators'],
     hardware: ['Hardware', 'Wires', 'G.I. Wire', 'Welding Rod', 'Slotted Angle', 'Tool Sets', 'Hand Tools', 'Power Tools', 'Safety Gear', 'Safes & Security', 'Garden Tools'],
-    construction: ['Cement', 'Fiber', 'G.I. Sheet', 'GI Pipes', 'M.S. Pipe', 'M.S. Section', 'Sheets', 'Shutter Section']
+    construction: ['Cement', 'Fiber', 'G.I. Sheet', 'GI Pipes', 'M.S. Pipe', 'M.S. Section', 'Sheets', 'Shutter Section', 'Gabion']
   };
   const search = document.getElementById('search');
   const group = document.getElementById('group');

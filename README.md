@@ -31,6 +31,6 @@ Do not request write access just to contribute. Do not change the original brand
 
 ## Important
 
-This is a static site. Enquiry links prepare or open WhatsApp messages; the site does not process payments or maintain live inventory. Products shown are not a guarantee of current stock.
+This is a static site. Enquiry links prepare or open WhatsApp messages. Customers pay by QR code or bank transfer to the firm's account shown in the "How to pay" section of `index.html` (marked with `PAYMENT:` comments) after an order is confirmed; the site itself does not process card payments or maintain live inventory. Products shown are not a guarantee of current stock.
 
 The repository does not yet define a project-wide software license. Do not assume public visibility grants permission to reuse the source code, trademark, logo, or photographs.
