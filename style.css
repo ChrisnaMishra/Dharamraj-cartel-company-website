@@ -149,3 +149,18 @@ footer a{overflow-wrap:anywhere}
   .wa-float{right:14px;bottom:14px;width:56px;height:56px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.calc{padding:88px 0 0}
+.calc-form{margin-top:28px;max-width:760px}
+.calc-out{max-width:760px;margin-top:24px;padding:24px;border-radius:10px;background:var(--tint)}
+.calc-out ul{list-style:none;padding:0;margin:0 0 12px}
+.calc-out li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;padding:10px 0;border-bottom:1px solid var(--line)}
+.calc-out li strong{color:var(--red)}
+.calc-out .small{color:var(--muted);margin-bottom:16px}
+.faq{padding:88px 0 0}
+.faq-list{margin-top:24px;max-width:820px;border-top:2px solid var(--ink)}
+.faq details{border-bottom:1px solid var(--line);padding:16px 4px}
+.faq summary{cursor:pointer;font-weight:600;font-size:1.12rem}
+.faq details p{margin-top:8px;color:var(--muted);max-width:44em}
+.faq details a{color:var(--red)}
+@media(max-width:560px){.calc-form{grid-template-columns:1fr 1fr}.calc,.faq{padding-top:60px}}
+label[hidden],.calc-out[hidden]{display:none}
