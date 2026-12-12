@@ -116,6 +116,16 @@ footer a{overflow-wrap:anywhere}
 .bank dd{margin:0;font-weight:600;overflow-wrap:anywhere}
 .pay-card.warn{background:var(--tint);border-color:var(--gold)}
 .pay-card.warn .btn{margin-top:auto;align-self:start}
+.crusher{padding:88px 0 0}
+.crusher-box{display:grid;grid-template-columns:1.2fr 1fr;gap:36px;padding:36px;border-radius:12px;background:var(--deep);color:#fff}
+.crusher-box h2{color:var(--gold)}
+.crusher-box .section-lead{color:#f3e7e8}
+.crusher-points{margin:22px 0 26px;padding-left:20px}
+.crusher-points li{margin-bottom:6px}
+.sizes{display:grid;grid-template-columns:auto 1fr;gap:12px 20px;align-content:center;margin:0}
+.sizes dt{font-weight:700;color:var(--gold);white-space:nowrap}
+.sizes dd{margin:0;color:#f3e7e8}
+@media(max-width:760px){.crusher-box{grid-template-columns:1fr;padding:26px}.sizes{grid-template-columns:1fr;gap:2px}.sizes dd{margin-bottom:10px}}
 @media(max-width:1000px){.how ol{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:820px){
   .hero{grid-template-columns:1fr;padding-top:40px;padding-bottom:60px;gap:32px}
