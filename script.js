@@ -97,3 +97,78 @@ if (list) {
   group.addEventListener('change', render);
   setLine(line);
 }
+
+// ---------- Gitti, sand and cement calculator (index page) ----------
+// RATES: fill in today's rate to show a rough cost (Rs per cft; cement Rs per 50 kg bag).
+// Leave a rate as null and the calculator asks the customer to get the rate on WhatsApp.
+const RATES = { g20: null, g12: null, g10: null, dust: null, sand: null, cement: null };
+const calc = document.getElementById('calc-form');
+if (calc) {
+  const C = NE ? {
+    names: { g20: 'गिट्टी 3/4″ (20 mm)', g12: 'गिट्टी 1/2″ (12 mm)', g10: 'गिट्टी 3/8″ (10 mm)', dust: 'ढुङ्गाको धुलो', sand: 'बालुवा', cement: 'सिमेन्ट' },
+    jobs: { rcc: 'RCC (1:1.5:3)', pcc: 'PCC (1:2:4)', fill: 'भर्ने काम' },
+    bags: n => n + ' बोरा', tippers: n => 'करिब ' + n + ' टिपर',
+    cost: n => 'अनुमानित मूल्य: रु. ' + n + ' (सामान मात्र; ढुवानी र भ्याट बाहेक)।',
+    noRate: 'आजको दर WhatsApp मा सोध्नुहोस्।',
+    note: 'अनुमानित परिमाण मात्र। ढलानमा सुख्खा सामानका लागि ५४% थपिएको छ। ',
+    hello: 'नमस्ते धर्मराज कार्टेल, कृपया यसको आजको दर दिनुहोस्:', work: 'काम: ', size: 'नाप: ', site: 'साइट: '
+  } : {
+    names: { g20: 'Gitti 3/4″ (20 mm)', g12: 'Gitti 1/2″ (12 mm)', g10: 'Gitti 3/8″ (10 mm)', dust: 'Stone dust', sand: 'Sand (balu)', cement: 'Cement' },
+    jobs: { rcc: 'RCC (1:1.5:3)', pcc: 'PCC (1:2:4)', fill: 'Filling' },
+    bags: n => n + ' bags', tippers: n => 'about ' + n + (n === '1.0' ? ' tipper' : ' tippers'),
+    cost: n => 'Rough cost: Rs ' + n + ' (material only; delivery and VAT not included).',
+    noRate: "Ask us for today's rate on WhatsApp.",
+    note: 'Rough quantity only. For concrete, 54% is added for dry material. ',
+    hello: "Namaste Dharamraj Cartel, please give me today's rate for:", work: 'Work: ', size: 'Size: ', site: 'Site: '
+  };
+  const MIX = { rcc: [1, 1.5, 3], pcc: [1, 2, 4] };
+  const BAG_CFT = 1.226; // one 50 kg cement bag is about 0.0347 m3
+  const num = id => parseFloat(document.getElementById(id).value);
+  const job = document.getElementById('c-job');
+  const matWrap = document.getElementById('c-mat-wrap');
+  const out = document.getElementById('c-out');
+  const listEl = document.getElementById('c-list');
+  const note = document.getElementById('c-note');
+  const wa = document.getElementById('c-wa');
+  const money = n => Math.round(n).toLocaleString('en-IN');
+
+  const update = () => {
+    matWrap.hidden = job.value !== 'fill';
+    const len = num('c-len'), wid = num('c-wid'), thk = num('c-thk');
+    const tip = num('c-tip') > 0 ? num('c-tip') : 100;
+    if (!(len > 0 && wid > 0 && thk > 0)) { out.hidden = true; return; }
+    const vol = len * wid * thk / 12; // cft of finished work
+    let items;
+    if (job.value === 'fill') {
+      items = [[document.getElementById('c-mat').value, Math.ceil(vol), 'cft']];
+    } else {
+      const [c, s, g] = MIX[job.value], dry = vol * 1.54, parts = c + s + g;
+      items = [['g20', Math.ceil(dry * g / parts), 'cft'], ['sand', Math.ceil(dry * s / parts), 'cft'], ['cement', Math.ceil(dry * c / parts / BAG_CFT), 'bag']];
+    }
+    let total = 0, priced = true;
+    const rows = items.map(([key, qty, unit]) => {
+      const li = document.createElement('li');
+      const name = document.createElement('span');
+      const amount = document.createElement('strong');
+      name.textContent = C.names[key];
+      amount.textContent = unit === 'bag' ? C.bags(qty) : qty + ' cft, ' + C.tippers((qty / tip).toFixed(1));
+      li.append(name, amount);
+      if (RATES[key] == null) priced = false; else total += qty * RATES[key];
+      return li;
+    });
+    listEl.replaceChildren(...rows);
+    note.textContent = (job.value === 'fill' ? '' : C.note) + (priced ? C.cost(money(total)) : C.noRate);
+    const site = document.getElementById('c-site').value.trim();
+    const msg = [C.hello,
+      ...items.map(([key, qty, unit]) => '- ' + C.names[key] + ': ' + (unit === 'bag' ? C.bags(qty) : qty + ' cft')),
+      C.work + C.jobs[job.value],
+      C.size + len + ' x ' + wid + ' ft, ' + thk + ' in'];
+    if (site) msg.push(C.site + site);
+    wa.href = whatsapp(msg.join('\n'));
+    out.hidden = false;
+  };
+  calc.addEventListener('input', update);
+  calc.addEventListener('change', update);
+  calc.addEventListener('submit', event => event.preventDefault());
+  update();
+}
