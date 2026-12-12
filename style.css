@@ -116,7 +116,7 @@ footer a{overflow-wrap:anywhere}
 .bank dd{margin:0;font-weight:600;overflow-wrap:anywhere}
 .pay-card.warn{background:var(--tint);border-color:var(--gold)}
 .pay-card.warn .btn{margin-top:auto;align-self:start}
-.crusher{padding:88px 0 0}
+.crusher{padding:0 0 88px}
 .crusher-box{display:grid;grid-template-columns:1.2fr 1fr;gap:36px;padding:36px;border-radius:12px;background:var(--deep);color:#fff}
 .crusher-box h2{color:var(--gold)}
 .crusher-box .section-lead{color:#f3e7e8}
