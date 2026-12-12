@@ -164,3 +164,67 @@ footer a{overflow-wrap:anywhere}
 .faq details a{color:var(--red)}
 @media(max-width:560px){.calc-form{grid-template-columns:1fr 1fr}.calc,.faq{padding-top:60px}}
 label[hidden],.calc-out[hidden]{display:none}
+
+/* ===== Mithila art theme: colours of Mithila painting, double black outlines, hatched borders ===== */
+:root{--ink:#1c1410;--deep:#1c1410;--red:#c0261b;--gold:#f2b416;--green:#2f7a3b;--pink:#d6457a;--paper:#fbf2df;--tint:#f6e2b8;--muted:#5e4639;--line:#d9c19a}
+body{background:var(--paper)}
+.band,.bar::after,footer::before{content:"";display:block;height:24px;background:url(./art/mithila-band.svg) left center/48px 24px repeat-x}
+.bar{background:var(--ink);color:var(--gold)}
+.bar::after{position:absolute;left:0;right:0;bottom:-24px;height:14px;background-size:28px 14px}
+.bar nav a{color:#fbf2df}
+h2{color:var(--ink)}
+h2::after{content:"";display:block;width:132px;height:11px;margin-top:12px;border-block:2px solid var(--ink);background:repeating-linear-gradient(45deg,var(--red) 0 2px,transparent 2px 6px)}
+.crusher-box h2::after{border-color:var(--gold);background:repeating-linear-gradient(45deg,var(--gold) 0 2px,transparent 2px 6px)}
+footer h2::after{display:none}
+.listcta h2::after,.pay-card h2::after{display:none}
+
+.hero{position:relative;background:var(--paper);color:var(--ink);border-bottom:24px solid transparent;border-image:url(./art/mithila-band.svg) 0 0 24 0 repeat;padding-top:86px}
+.hero::before{content:"";position:absolute;inset:34px max(10px,calc((100% - 1200px)/2)) 22px;border:3px solid var(--ink);outline:2px solid var(--red);outline-offset:-9px;border-radius:4px;pointer-events:none}
+.hero::after{content:"";position:absolute;left:50%;bottom:-62px;transform:translateX(-50%);width:210px;height:70px;background:url(./art/mithila-fish.svg) center/contain no-repeat;z-index:2}
+.hero h1{color:var(--red)}
+.deva{color:var(--ink)}
+.lead{color:var(--muted)}
+.btn{border:2px solid var(--ink);border-radius:4px;box-shadow:3px 3px 0 var(--ink)}
+.btn:hover{background:#ffc93d;border-color:var(--ink)}
+.btn.ghost{color:var(--ink);background:#fff}
+.btn.ghost:hover{background:var(--tint);border-color:var(--ink)}
+.sub-cta a{color:var(--red)}
+.trust{border-top:2px dashed var(--line);color:var(--ink)}
+.trust li::before{width:10px;height:10px;background:var(--red);border:2px solid var(--ink)}
+.trade{padding-top:110px;padding-bottom:0}
+
+.tiles a{background:#fffaf0;border:2px solid var(--ink);border-radius:6px;box-shadow:inset 0 0 0 4px #fffaf0,inset 0 0 0 6px var(--red)}
+.tiles a:hover{border-color:var(--ink);box-shadow:inset 0 0 0 4px #fffaf0,inset 0 0 0 6px var(--gold),5px 5px 0 var(--ink)}
+.tile-ico{background:var(--gold);border:2px solid var(--ink);color:var(--ink);border-radius:50%}
+.tile-more{color:var(--red)}
+
+.crusher-box{background:var(--red);border:3px solid var(--ink);box-shadow:inset 0 0 0 8px var(--red),inset 0 0 0 10px var(--gold);background-image:url(./art/mithila-lotus.svg);background-repeat:no-repeat;background-position:right 22px bottom 18px;background-size:120px}
+.crusher-box .btn{box-shadow:3px 3px 0 var(--ink)}
+.crusher-box .sub-cta a{color:var(--gold)}
+.sizes dt{color:var(--gold)}
+.sizes dd,.crusher-box .section-lead{color:#fff4e0}
+.calc-out{background:#fffaf0;border:2px solid var(--ink);box-shadow:inset 0 0 0 4px #fffaf0,inset 0 0 0 6px var(--green)}
+
+.how{position:relative;background:var(--tint);border-block:2px solid var(--ink);margin-top:88px}
+.how::before{content:"";position:absolute;left:50%;top:-34px;transform:translateX(-50%);width:110px;height:62px;background:url(./art/mithila-lotus.svg) center/contain no-repeat}
+.how li::before{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:var(--red);color:var(--gold);font-size:1.6rem;border:3px double var(--paper);box-shadow:0 0 0 2px var(--ink)}
+.calc+.how{margin-top:88px}
+
+.about-grid div{border-left:6px double var(--red)}
+.pay-card,.faq-list{border-color:var(--ink)}
+.faq summary::marker{color:var(--red)}
+.faq details[open] summary{color:var(--red)}
+input,select,textarea{background:#fffaf0;border:2px solid #8a6a55;border-radius:4px}
+input:focus,select:focus,textarea:focus{outline-color:var(--gold);border-color:var(--ink)}
+
+.page-head{background:var(--paper);color:var(--ink);border-bottom:24px solid transparent;border-image:url(./art/mithila-band.svg) 0 0 24 0 repeat;padding-top:72px}
+.page-head h1{color:var(--red)}
+.page-head p{color:var(--muted)}
+.chips button[aria-pressed="true"]{background:var(--red);border-color:var(--ink);color:#fff}
+.goods a{color:var(--red)}
+.listcta{border:2px solid var(--ink);box-shadow:inset 0 0 0 4px var(--tint),inset 0 0 0 6px var(--red)}
+
+footer{background:var(--ink);color:#f3e6cf;padding-top:0}
+footer::before{margin-bottom:56px}
+footer h2{color:var(--gold)}
+@media(max-width:560px){.hero::before{inset:28px 8px 18px}.hero{padding-top:70px}.crusher-box{background-size:84px}}
