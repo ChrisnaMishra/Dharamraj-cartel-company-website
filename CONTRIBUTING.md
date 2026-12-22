@@ -5,7 +5,7 @@ Thank you for helping improve the Dharamraj Cartel website. Reports, practical s
 ## Before changing code
 1. Search existing Issues and Pull Requests to avoid duplicating work.
 2. For major layout, brand, logo, product catalogue or navigation changes, open an Issue first.
-3. Send pull requests to the **`development`** branch, not `main`. The `main` branch is reserved for the approved public website.
+3. Send pull requests to the **`main`** branch. The public website is published from `main`, so nothing goes live until the maintainer reviews and merges it.
 4. Work in a fork and feature branch. Direct write access to the original repository is not required for a contribution.
 
 ## Useful contributions
@@ -28,7 +28,7 @@ Thank you for helping improve the Dharamraj Cartel website. Reports, practical s
 Please do not replace or redraw the original Dharamraj Cartel trademark artwork or introduce a new brand identity without approval. Example photos must not imply an item is in stock. Rates, availability, warranties, registration details and supplier claims must be confirmed by the owner.
 
 ## Review
-Opening a pull request does not mean it will be accepted. The maintainer may ask for changes and decides whether and when to merge it. Community code changes should be tested on `development` before being considered for `main`.
+Opening a pull request does not mean it will be accepted. The maintainer may ask for changes and decides whether and when to merge it. Community code changes should be tested before they are merged, because merging publishes them to the live website.
 
 ## License note
 This repository does not currently include a project-wide software license. Public visibility alone does not give permission to reuse the site's artwork, trademark, photos or code elsewhere. The owner should choose and publish a license before granting broad reuse permissions.

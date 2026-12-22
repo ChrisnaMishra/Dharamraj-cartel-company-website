@@ -18,7 +18,7 @@
 - [ ] Original Dharamraj Cartel brand artwork has not been altered without approval.
 
 ## Merge target
-- [ ] This pull request targets `development`, unless the maintainer requested a different target.
+- [ ] This pull request targets `main`, unless the maintainer requested a different target.
 
 ## Screenshots
 <!-- Add before/after screenshots for visual changes. -->
