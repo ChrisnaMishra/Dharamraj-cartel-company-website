@@ -24,7 +24,7 @@ Community contributions are welcome. Useful help includes testing the site on mo
 
 1. Fork the repository and create a feature branch in your fork.
 2. Test your change in a browser.
-3. Open a pull request targeting `development`, not `main`.
+3. Open a pull request targeting `main`. The maintainer reviews it before it goes live.
 4. The repository owner reviews contributions before anything is merged into the public site.
 
 Do not request write access just to contribute. Do not change the original brand artwork without approval, use unlicensed assets, post confidential data, or commit passwords, tokens, API keys, or other secrets.

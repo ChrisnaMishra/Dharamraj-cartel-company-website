@@ -9,7 +9,7 @@ Please use the repository's Issue templates for:
 Include the page URL, device/browser and a screenshot when useful. Never include passwords, account tokens, private customer data or confidential supplier information.
 
 ## Contributing code
-Read [CONTRIBUTING.md](CONTRIBUTING.md) and submit changes as a pull request targeting `development`. Do not push directly to `main`.
+Read [CONTRIBUTING.md](CONTRIBUTING.md) and submit changes as a pull request targeting `main`. Do not push directly to `main`.
 
 ## Security concerns
 Do not report vulnerabilities publicly. Follow [SECURITY.md](SECURITY.md).
