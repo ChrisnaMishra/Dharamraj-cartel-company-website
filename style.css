@@ -85,6 +85,8 @@ footer a{overflow-wrap:anywhere}
 .tiles{list-style:none;padding:0;margin-top:32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
 .tiles a{display:flex;flex-direction:column;gap:10px;height:100%;padding:24px;border:1px solid var(--line);border-radius:10px;text-decoration:none;background:#fff;transition:border-color .15s,box-shadow .15s}
 .tiles a:hover{border-color:var(--gold);box-shadow:0 8px 24px #2b070b14}
+.tiles a{overflow:hidden}
+.tiles img{display:block;width:calc(100% + 48px);max-width:none;height:auto;aspect-ratio:16/9;object-fit:cover;margin:-24px -24px 8px;background:var(--tint)}
 .tile-ico{width:44px;height:44px;padding:9px;border-radius:10px;background:var(--tint);color:var(--red)}
 .tiles h3{font-size:1.25rem;color:var(--red)}
 .tiles p{color:var(--muted);font-size:.98rem;flex:1}
