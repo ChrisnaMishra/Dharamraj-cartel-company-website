@@ -39,6 +39,8 @@ const GOODS = [
 {n:"Plumbing Pipes and Fittings",c:"Hardware"},
 {n:"Aggregate (Gitti)",c:"Aggregates"},
 {n:"Sand (Balu)",c:"Aggregates"},
+{n:"Bricks",c:"Bricks and Blocks"},
+{n:"Concrete Blocks",c:"Bricks and Blocks"},
 {n:"Bitumen",c:"Bitumen"},
 {n:"OPC (Ordinary Portland Cement)",c:"Cement"},
 {n:"PPC (Portland Pozzolana Cement)",c:"Cement"},

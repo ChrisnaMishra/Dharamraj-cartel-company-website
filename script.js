@@ -40,7 +40,7 @@ if (list) {
     electrical: ['Electrical', 'Electronics'],
     machinery: ['Machinery Parts', 'Generators'],
     hardware: ['Hardware', 'Wires', 'G.I. Wire', 'Welding Rod', 'Slotted Angle', 'Tool Sets', 'Hand Tools', 'Power Tools', 'Safety Gear', 'Safes & Security', 'Garden Tools'],
-    construction: ['Aggregates', 'Bitumen', 'Cement', 'Fiber', 'G.I. Sheet', 'GI Pipes', 'M.S. Pipe', 'M.S. Section', 'Sheets', 'Shutter Section', 'Gabion']
+    construction: ['Bricks and Blocks', 'Aggregates', 'Bitumen', 'Cement', 'Fiber', 'G.I. Sheet', 'GI Pipes', 'M.S. Pipe', 'M.S. Section', 'Sheets', 'Shutter Section', 'Gabion']
   };
   const search = document.getElementById('search');
   const group = document.getElementById('group');
