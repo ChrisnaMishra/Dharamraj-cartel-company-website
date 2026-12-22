@@ -101,6 +101,37 @@ footer a{overflow-wrap:anywhere}
 .listcta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 32px;margin:-48px 0 88px;padding:32px;border-radius:12px;background:var(--tint)}
 .listcta h2{font-size:1.5rem}
 .listcta p{margin-top:6px;color:var(--muted);max-width:34em}
+.guides{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;margin-top:28px}
+.guides span{font-weight:600;margin-right:4px}
+.guides a{padding:8px 15px;border:1px solid var(--line);border-radius:6px;background:var(--tint);font-weight:600;text-decoration:none}
+.guides a:hover{border-color:var(--red);color:var(--red)}
+.crumbs{margin-bottom:18px;font-size:.95rem}
+.guide{padding-block:56px 88px}
+.guide>h2{font-size:clamp(1.5rem,2.8vw,2rem);margin-top:56px}
+.guide>h2:first-child{margin-top:0}
+.table-wrap{overflow-x:auto;margin-top:24px;border-top:2px solid var(--ink)}
+.guide table{width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums}
+.guide th,.guide td{padding:13px 20px 13px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.guide thead th{color:var(--muted);font-weight:600;font-size:.95rem}
+.guide tbody th{font-weight:600}
+@media(max-width:640px){
+  .stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .stack tbody,.stack tr,.stack tbody th,.stack td{display:block}
+  .stack tr{padding:16px 0;border-bottom:1px solid var(--line)}
+  .guide .stack tbody th,.guide .stack td{padding:0;border:0}
+  .guide .stack tbody th{font-size:1.12rem;color:var(--red)}
+  .guide .stack td{margin-top:8px}
+  .stack td::before{content:attr(data-label);display:block;color:var(--muted);font-size:.9rem}
+}
+.tips{margin-top:20px;padding-left:22px;max-width:44em}
+.tips li{margin-bottom:10px}
+.tips li::marker{color:var(--red)}
+.qa{max-width:44em}
+.qa h3{font-size:1.15rem;margin-top:24px}
+.qa p{margin-top:6px;color:var(--muted)}
+.guide-cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 32px;margin-top:56px;padding:32px;border-radius:12px;background:var(--tint)}
+.guide-cta h2{font-size:1.5rem}
+.guide-cta p{margin-top:6px;color:var(--muted);max-width:34em}
 .legal{max-width:760px;padding:24px 0 80px}
 .legal h2{font-size:1.4rem;margin:36px 0 10px}
 
