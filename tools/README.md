@@ -42,3 +42,13 @@ python3 tools/build_nepali.py
 ```
 
 Run it after changing any English page. It stops with an error that names the line if an English sentence it translates has changed, so you can add the new Nepali wording to the script first. Product names in `goods.js` stay in English on both versions.
+
+## Python: build the product pages
+
+`cement.html`, `tmt-rod.html`, `gitti-sand.html`, `gi-sheet.html`, `ms-pipe-section.html` and their `ne/` versions are generated:
+
+```bash
+python3 tools/build_nepali.py && python3 tools/build_product_pages.py
+```
+
+Edit the text in `PAGES` inside the script, never the generated files. The header and footer come from `legal.html`, so run it again after changing those.
